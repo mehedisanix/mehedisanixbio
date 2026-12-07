@@ -1,6 +1,0 @@
-name = "mehedisanix-cyber-site"
-main = "worker.js"
-compatibility_date = "2026-11-23"
-
-[observability]
-enabled = true
